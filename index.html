@@ -178,6 +178,15 @@
     background: #f9f9f7;
     margin-bottom: 8px;
     position: relative;
+    text-decoration: none;
+    display: block;
+    color: inherit;
+    transition: border-color 0.15s, background 0.15s;
+  }
+
+  .project:hover {
+    border-color: #aaa;
+    background: #f4f4f2;
   }
 
   .project::before {
@@ -195,7 +204,24 @@
     margin-bottom: 6px;
   }
 
-  .proj-name { font-size: 14px; font-weight: 700; }
+  .proj-name {
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .proj-name svg {
+    width: 12px;
+    height: 12px;
+    stroke: #aaa;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
 
   .proj-tag {
     font-family: 'Space Mono', monospace;
@@ -335,41 +361,56 @@
   <div class="section">
     <div class="section-label">Projects</div>
 
-    <div class="project">
+    <a class="project" href="https://bhuvi-kc.github.io/" target="_blank">
       <div class="proj-header">
-        <div class="proj-name">To-Do List</div>
+        <div class="proj-name">
+          Personal Portfolio Website
+          <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </div>
+        <div class="proj-tag">LIVE</div>
       </div>
-      <div class="proj-desc">Interactive task manager built with HTML, CSS, and vanilla JavaScript. Supports adding, completing, and deleting tasks using DOM manipulation.</div>
+      <div class="proj-desc">Personal resume website built with HTML and CSS, featuring a structured layout with sections for education, skills, projects, and interests.</div>
       <div class="proj-stack">
         <span class="chip">HTML</span>
         <span class="chip">CSS</span>
         <span class="chip">GitHub Pages</span>
       </div>
-    </div>
+    </a>
 
-    <div class="project">
+    <a class="project" href="https://bhuvi-kc.github.io/password-checker/" target="_blank">
       <div class="proj-header">
-        <div class="proj-name">Grade Calculator</div>
+        <div class="proj-name">
+          Password Strength Checker
+          <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </div>
+        <div class="proj-tag">LIVE</div>
       </div>
-      <div class="proj-desc">C++ CLI tool that accepts a student's pool selection (A/B) and computes total marks, average, and grade across 5 subjects using arrays, loops, and conditionals.</div>
+      <div class="proj-desc">Interactive web tool that evaluates password strength in real time using JavaScript. Includes a checklist of security criteria, a strength meter, show/hide toggle, copy to clipboard, and a secure password generator.</div>
+      <div class="proj-stack">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">GitHub Pages</span>
+      </div>
+    </a>
+
+    <a class="project" href="https://github.com/bhuvi-kc/Grade-Calculator-CPP" target="_blank">
+      <div class="proj-header">
+        <div class="proj-name">
+          Grade Calculator
+          <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </div>
+        <div class="proj-tag">C++</div>
+      </div>
+      <div class="proj-desc">CLI tool that accepts a student's pool selection (A/B) and computes total marks, average, and grade across 5 subjects using arrays, loops, and conditionals.</div>
       <div class="proj-stack">
         <span class="chip">C++</span>
+        <span class="chip">Arrays</span>
+        <span class="chip">CLI</span>
         <span class="chip">GitHub</span>
-        <span class="chip">Data Structures</span>
       </div>
-    </div>
-
-    <div class="project">
-      <div class="proj-header">
-        <div class="proj-name">portfolio website</div>
-      </div>
-      <div class="proj-desc">Personal resume website built with HTML and CSS, featuring a structured layout with sections for education, skills, projects, and interests.</div>
-      <div class="proj-stack">
-        <span class="chip">C++</span>
-        <span class="chip">GitHub</span>
-        <span class="chip">Data Structures</span>
-      </div>
-    </div>
+    </a>
+  </div>
 
   <!-- INTERESTS -->
   <div class="section">
